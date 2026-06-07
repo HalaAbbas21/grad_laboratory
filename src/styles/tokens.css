@@ -1,0 +1,43 @@
+:root {
+  --background: 0.992 0.005 220; /* #F9FDFF */
+  --foreground: 0.255 0.045 250; /* #112438 */
+
+  --card: 1 0 0;
+  --card-foreground: 0.255 0.045 250;
+  --popover: 1 0 0;
+  --popover-foreground: 0.255 0.045 250;
+
+  --primary: 0.62 0.16 240; /* #008FD2 blue */
+  --primary-foreground: 0.99 0.005 240;
+  --primary-soft: 0.95 0.04 240; /* #DFF1FF */
+
+  --secondary: 0.74 0.16 150; /* #51C672 green */
+  --secondary-foreground: 0.22 0.05 150;
+  --secondary-soft: 0.95 0.05 150;
+
+  --accent: 0.62 0.17 320; /* #B25EC5 purple */
+  --accent-foreground: 0.99 0.005 320;
+  --accent-soft: 0.95 0.04 320;
+
+  --highlight: 0.86 0.16 90; /* #FACB39 yellow */
+  --highlight-foreground: 0.28 0.06 80;
+  --highlight-soft: 0.97 0.06 95;
+
+  --muted: 0.965 0.012 240;
+  --muted-foreground: 0.52 0.03 250;
+
+  --destructive: 0.62 0.22 25;
+  --destructive-foreground: 0.99 0.005 25;
+
+  --success: 0.7 0.16 155;
+  --success-foreground: 0.99 0.005 155;
+
+  --warning: 0.82 0.15 80;
+  --warning-foreground: 0.28 0.06 80;
+
+  --border: 0.92 0.015 240;
+  --input: 0.93 0.015 240;
+  --ring: 0.62 0.16 240;
+
+  --radius: 1rem; /* 16px base */
+}

@@ -1,0 +1,58 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: oklch(var(--border));
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Tajawal', 'Nunito', system-ui, sans-serif;
+    color: oklch(var(--foreground));
+    background-color: oklch(var(--background));
+    /* Surface ambient gradient: blue glow top-start + yellow glow top-end */
+    background-image:
+      radial-gradient(60rem 40rem at 0% -10%, oklch(0.62 0.16 240 / 0.1), transparent 60%),
+      radial-gradient(55rem 38rem at 100% -8%, oklch(0.86 0.16 90 / 0.12), transparent 60%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Quicksand', 'Tajawal', system-ui, sans-serif;
+    letter-spacing: -0.01em;
+  }
+
+  /* Arabic headings use Tajawal as the primary face */
+  :lang(ar) h1,
+  :lang(ar) h2,
+  :lang(ar) h3,
+  :lang(ar) h4 {
+    font-family: 'Tajawal', system-ui, sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid oklch(var(--ring));
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: oklch(var(--border));
+    border-radius: 999px;
+  }
+}
